@@ -3,6 +3,6 @@ This software code is associated with the article "Automated classification of d
 
 - Feature extraction: a code section taking a numpy array of sliced images as input and computing color and texture descriptors for further analysis.
 - Labeling: a code section taking sliced images and images descriptors as input and allowing for classifying these images through visual inspection of clusters retrieved using self-organizing maps (SOM). Clusters are computed using images descriptors, their associated labels are then attributed to sliced images for learning.
-- Learning: a code section taking a partially labeled datasets of sliced images as input for supervised learning using Convolutional Neural Networks (CNN). It is also possible to make use of the unlabeled data in a semi-supervised way using the Mean Teacher architecture proposed by Tarvainen et al. (2017).
+- Learning: a code section taking a partially labeled dataset of sliced images as input for supervised learning using Convolutional Neural Networks (CNN). It is also possible to make use of the unlabeled data in a semi-supervised way using the Mean Teacher architecture proposed by Tarvainen et al. (2017).
 
-The data set used in the associated article is provided to run the code (little_images.npz) as a compressed numpy array. Other images data sets can be imported by the user. 
+A dataset used in the associated article is provided to run the code (little_images.npy) as a compressed numpy array. Other images data sets can be imported by the user. 

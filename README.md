@@ -1,4 +1,4 @@
-# Automated classification of drill-core photographs
+# Automated classification of drill-core photographs: a complete workflow for weakly supervised training
 This software code is associated with the article "Automated classification of drill-core photographs: a complete workflow for weakly supervised training" submitted to Computers and Geosciences. It contains the following code snippets:
 
 - Feature extraction: a code snippet taking a numpy array of sliced images as input and computing color and texture descriptors for further analysis.

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and the data set."
+title: "Code for: Automated classification of drill core photographs: a complete workflow for weakly supervised training"
+type: software
+license: MIT
+repository-code: "https://github.com/MehdiSerdoun/Core-photographs"
+authors:
+  - family-names: Serdoun
+    given-names: Mehdi
+    orcid: "https://orcid.org/0009-0007-1235-5203"
+  - family-names: Sur
+    given-names: Frédéric
+    orcid: "https://orcid.org/0000-0001-8076-3849"
+  - family-names: Milesi
+    given-names: Gaétan
+    orcid: "https://orcid.org/0000-0001-8658-9837"
+  - family-names: Obin
+    given-names: Thomas
+  - family-names: Mercadier
+    given-names: Julien
+preferred-citation:
+  type: article
+  title: "Automated classification of drill core photographs: A complete workflow for weakly supervised training"
+  journal: "Computers & Geosciences"
+  volume: 212
+  year: 2026
+  doi: "10.1016/j.cageo.2026.106156"
+  authors:
+    - family-names: Serdoun
+      given-names: Mehdi
+    - family-names: Sur
+      given-names: Frédéric
+    - family-names: Milesi
+      given-names: Gaétan
+    - family-names: Obin
+      given-names: Thomas
+    - family-names: Mercadier
+      given-names: Julien
+references:
+  - type: dataset
+    title: "Drill core photograph slices and weak labels for \"Automated classification of drill core photographs: A complete workflow for weakly supervised training\""
+    doi: "10.5281/zenodo.25023668"
